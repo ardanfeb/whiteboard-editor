@@ -8,6 +8,21 @@ npm run dev      # http://localhost:5173
 npm run build
 ```
 
+## Tampilan
+
+![Mode mind map](docs/screenshots/mindmap-light.png)
+
+![Mode diagram](docs/screenshots/diagram-light.png)
+
+<details>
+<summary>Tema gelap</summary>
+
+| Mind map | Diagram |
+|---|---|
+| ![Mind map, tema gelap](docs/screenshots/mindmap-dark.png) | ![Diagram, tema gelap](docs/screenshots/diagram-dark.png) |
+
+</details>
+
 ## Mode Mind map
 - Kanvas tak terbatas: geser (seret / scroll), zoom (Ctrl + scroll, pinch), muat ke layar
 - Layout otomatis kiri–kanan, garis bezier berwarna per cabang
